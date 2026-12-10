@@ -5,6 +5,11 @@ notifications, price history, and service/update tooling. Site parsers can break
 when page layouts change. Supply your own credentials locally; never commit
 tokens, chat configuration, or runtime data. Setup instructions below are in Turkish.
 
+**Status:** single-user predecessor of [KeepMoney](https://github.com/menesdeniz1/keepmoney),
+which carries the same ideas (multi-source prices, 30-day low, sets) into a
+multi-user web dashboard, Telegram bot and CLI. This repository is no longer
+developed. It was built with AI coding agents (Claude); see the commit trailers.
+
 Amazon.tr, Hepsiburada, N11, Trendyol, Akakçe, Tebilon vb. sitelerden PC parçası
 fiyat/stok takibi yapar, hedef tutunca **Telegram'a** bildirim atar. Aynı ürünü
 birden çok kaynaktan (Akakçe birincil) izleyip **en ucuzunu** bildirir.
